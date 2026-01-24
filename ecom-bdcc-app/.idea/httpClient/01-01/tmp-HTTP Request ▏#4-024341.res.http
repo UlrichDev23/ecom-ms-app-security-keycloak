@@ -1,0 +1,36 @@
+// Status: 200, time: 576ms, size: 282 B
+### HTTP Request ▏#4
+GET http://localhost:8087/api/product HTTP/1.1
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+content-type: application/json
+date: Thu, 01 Jan 2026 13:43:41 GMT
+expires: 0
+pragma: no-cache
+transfer-encoding: chunked
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+x-content-type-options: nosniff
+x-xss-protection: 0
+
+[
+  {
+    "id": "a1c86109-3acf-43ea-b25a-43d26b6765d0",
+    "name": "Computer",
+    "price": 4300.0,
+    "quantity": 25
+  },
+  {
+    "id": "6035df22-ef98-46dc-b05f-97d532aa6272",
+    "name": "Printer",
+    "price": 2700.0,
+    "quantity": 40
+  },
+  {
+    "id": "4e7fd33b-8d66-45d4-98fc-d719e1faf313",
+    "name": "Smart phone",
+    "price": 6500.0,
+    "quantity": 12
+  }
+]
+>> C:\Users\DELL\Pictures\springProject\ecom-bdcc-app\.idea\httpClient\01-01\HTTP Request ▏#4\2026-01-01T144341.json

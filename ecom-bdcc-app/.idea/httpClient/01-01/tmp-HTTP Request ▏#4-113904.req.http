@@ -1,0 +1,6 @@
+// Size: 0 B
+### HTTP Request ▏#4
+GET http://localhost:8087/api/product HTTP/1.1
+Authorization: Bearer
+Content-Length: 0
+

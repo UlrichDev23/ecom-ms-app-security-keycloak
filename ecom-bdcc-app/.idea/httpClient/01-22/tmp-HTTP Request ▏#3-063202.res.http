@@ -1,0 +1,17 @@
+// Status: 401, time: 21ms, size: 107 B
+### HTTP Request ▏#3
+POST http://localhost:8080/realms/bdcc-realm/protocol/openid-connect/token HTTP/1.1
+cache-control: no-store
+content-length: 107
+content-type: application/json
+pragma: no-cache
+referrer-policy: no-referrer
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+
+{
+  "error": "unauthorized_client",
+  "error_description": "Public client not allowed to retrieve service account"
+}
+>> C:\Users\DELL\Pictures\springProject\ecom-bdcc-app\.idea\httpClient\01-22\HTTP Request ▏#3\2026-01-22T063202.json

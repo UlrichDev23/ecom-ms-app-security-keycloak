@@ -1,0 +1,233 @@
+// Status: 200, time: 703ms, size: 3,39 kB
+### HTTP Request ▏#2
+GET http://localhost:8888/api/orders HTTP/1.1
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+content-type: application/json
+date: Thu, 22 Jan 2026 05:36:38 GMT
+expires: 0
+pragma: no-cache
+transfer-encoding: chunked
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+x-content-type-options: nosniff
+x-xss-protection: 0
+
+[
+  {
+    "id": "58c44c27-7744-4bf0-b2af-35249645aabb",
+    "date": "2026-01-22",
+    "state": "PENDING",
+    "productItems": [
+      {
+        "id": 1,
+        "productId": "730da3d9-369a-4765-a9e5-21f98cbb9c91",
+        "price": 4300.0,
+        "quantity": 3,
+        "product": {
+          "id": "730da3d9-369a-4765-a9e5-21f98cbb9c91",
+          "name": "Computer",
+          "price": 4300.0,
+          "quantity": 25
+        }
+      },
+      {
+        "id": 2,
+        "productId": "0f5ee8a4-8c16-4001-921d-935f6ab8c5c7",
+        "price": 2700.0,
+        "quantity": 3,
+        "product": {
+          "id": "0f5ee8a4-8c16-4001-921d-935f6ab8c5c7",
+          "name": "Printer",
+          "price": 2700.0,
+          "quantity": 40
+        }
+      },
+      {
+        "id": 3,
+        "productId": "6fd1826b-5c98-4571-8ca3-3480847b141e",
+        "price": 6500.0,
+        "quantity": 19,
+        "product": {
+          "id": "6fd1826b-5c98-4571-8ca3-3480847b141e",
+          "name": "Smart phone",
+          "price": 6500.0,
+          "quantity": 12
+        }
+      }
+    ]
+  },
+  {
+    "id": "584a5e31-4f18-413f-b6e3-d00fc9c44afb",
+    "date": "2026-01-22",
+    "state": "PENDING",
+    "productItems": [
+      {
+        "id": 4,
+        "productId": "730da3d9-369a-4765-a9e5-21f98cbb9c91",
+        "price": 4300.0,
+        "quantity": 12,
+        "product": {
+          "id": "730da3d9-369a-4765-a9e5-21f98cbb9c91",
+          "name": "Computer",
+          "price": 4300.0,
+          "quantity": 25
+        }
+      },
+      {
+        "id": 5,
+        "productId": "0f5ee8a4-8c16-4001-921d-935f6ab8c5c7",
+        "price": 2700.0,
+        "quantity": 9,
+        "product": {
+          "id": "0f5ee8a4-8c16-4001-921d-935f6ab8c5c7",
+          "name": "Printer",
+          "price": 2700.0,
+          "quantity": 40
+        }
+      },
+      {
+        "id": 6,
+        "productId": "6fd1826b-5c98-4571-8ca3-3480847b141e",
+        "price": 6500.0,
+        "quantity": 17,
+        "product": {
+          "id": "6fd1826b-5c98-4571-8ca3-3480847b141e",
+          "name": "Smart phone",
+          "price": 6500.0,
+          "quantity": 12
+        }
+      }
+    ]
+  },
+  {
+    "id": "5bccfcfc-6592-4ebb-a764-9a6e23e94221",
+    "date": "2026-01-22",
+    "state": "PENDING",
+    "productItems": [
+      {
+        "id": 7,
+        "productId": "730da3d9-369a-4765-a9e5-21f98cbb9c91",
+        "price": 4300.0,
+        "quantity": 12,
+        "product": {
+          "id": "730da3d9-369a-4765-a9e5-21f98cbb9c91",
+          "name": "Computer",
+          "price": 4300.0,
+          "quantity": 25
+        }
+      },
+      {
+        "id": 8,
+        "productId": "0f5ee8a4-8c16-4001-921d-935f6ab8c5c7",
+        "price": 2700.0,
+        "quantity": 9,
+        "product": {
+          "id": "0f5ee8a4-8c16-4001-921d-935f6ab8c5c7",
+          "name": "Printer",
+          "price": 2700.0,
+          "quantity": 40
+        }
+      },
+      {
+        "id": 9,
+        "productId": "6fd1826b-5c98-4571-8ca3-3480847b141e",
+        "price": 6500.0,
+        "quantity": 9,
+        "product": {
+          "id": "6fd1826b-5c98-4571-8ca3-3480847b141e",
+          "name": "Smart phone",
+          "price": 6500.0,
+          "quantity": 12
+        }
+      }
+    ]
+  },
+  {
+    "id": "b53e2b2d-4292-4dec-93f6-7d7fb8c9d85e",
+    "date": "2026-01-22",
+    "state": "PENDING",
+    "productItems": [
+      {
+        "id": 10,
+        "productId": "730da3d9-369a-4765-a9e5-21f98cbb9c91",
+        "price": 4300.0,
+        "quantity": 9,
+        "product": {
+          "id": "730da3d9-369a-4765-a9e5-21f98cbb9c91",
+          "name": "Computer",
+          "price": 4300.0,
+          "quantity": 25
+        }
+      },
+      {
+        "id": 11,
+        "productId": "0f5ee8a4-8c16-4001-921d-935f6ab8c5c7",
+        "price": 2700.0,
+        "quantity": 4,
+        "product": {
+          "id": "0f5ee8a4-8c16-4001-921d-935f6ab8c5c7",
+          "name": "Printer",
+          "price": 2700.0,
+          "quantity": 40
+        }
+      },
+      {
+        "id": 12,
+        "productId": "6fd1826b-5c98-4571-8ca3-3480847b141e",
+        "price": 6500.0,
+        "quantity": 2,
+        "product": {
+          "id": "6fd1826b-5c98-4571-8ca3-3480847b141e",
+          "name": "Smart phone",
+          "price": 6500.0,
+          "quantity": 12
+        }
+      }
+    ]
+  },
+  {
+    "id": "baab21fa-5ecb-4104-bdbe-2f28cf2c8f83",
+    "date": "2026-01-22",
+    "state": "PENDING",
+    "productItems": [
+      {
+        "id": 13,
+        "productId": "730da3d9-369a-4765-a9e5-21f98cbb9c91",
+        "price": 4300.0,
+        "quantity": 13,
+        "product": {
+          "id": "730da3d9-369a-4765-a9e5-21f98cbb9c91",
+          "name": "Computer",
+          "price": 4300.0,
+          "quantity": 25
+        }
+      },
+      {
+        "id": 14,
+        "productId": "0f5ee8a4-8c16-4001-921d-935f6ab8c5c7",
+        "price": 2700.0,
+        "quantity": 7,
+        "product": {
+          "id": "0f5ee8a4-8c16-4001-921d-935f6ab8c5c7",
+          "name": "Printer",
+          "price": 2700.0,
+          "quantity": 40
+        }
+      },
+      {
+        "id": 15,
+        "productId": "6fd1826b-5c98-4571-8ca3-3480847b141e",
+        "price": 6500.0,
+        "quantity": 6,
+        "product": {
+          "id": "6fd1826b-5c98-4571-8ca3-3480847b141e",
+          "name": "Smart phone",
+          "price": 6500.0,
+          "quantity": 12
+        }
+      }
+    ]
+  }
+]
+>> C:\Users\DELL\Pictures\springProject\ecom-bdcc-app\.idea\httpClient\01-22\HTTP Request ▏#2\2026-01-22T063638.json

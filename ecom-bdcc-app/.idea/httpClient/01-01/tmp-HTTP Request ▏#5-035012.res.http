@@ -1,0 +1,266 @@
+// Status: 200, time: 555ms, size: 8,73 kB
+### HTTP Request ▏#5
+GET http://localhost:8087/api/auth HTTP/1.1
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+content-type: application/json
+date: Thu, 01 Jan 2026 14:50:12 GMT
+expires: 0
+pragma: no-cache
+transfer-encoding: chunked
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+x-content-type-options: nosniff
+x-xss-protection: 0
+
+{
+  "authorities": [
+    {
+      "authority": "SCOPE_email"
+    },
+    {
+      "authority": "offline_access"
+    },
+    {
+      "authority": "default-roles-bdcc-realm"
+    },
+    {
+      "authority": "ADMIN"
+    },
+    {
+      "authority": "uma_authorization"
+    },
+    {
+      "authority": "USER"
+    },
+    {
+      "authority": "SCOPE_profile"
+    }
+  ],
+  "details": {
+    "remoteAddress": "127.0.0.1",
+    "sessionId": null
+  },
+  "authenticated": true,
+  "principal": {
+    "tokenValue": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJGR2xNXzBJOHhkSi1yeW5UTk9YeEItV3VkSTA0U2hibk5tcGc1OGo3Y3NZIn0.eyJleHAiOjE3NjcyNzkyNDAsImlhdCI6MTc2NzI3ODk0MCwianRpIjoib25ydHJvOjRjYTY3NDczLWViNjAtOTg1NC1hNzQyLTRkYzExOTUzYWEyNSIsImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODA4MC9yZWFsbXMvYmRjYy1yZWFsbSIsImF1ZCI6ImFjY291bnQiLCJzdWIiOiIyYzQwZWQzMS01MWYyLTQ0MTgtYWQ5Ni1hMmRjOTI1MGY2OTYiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJlY29tLWNsaWVudC1hbmciLCJzaWQiOiJkNGIxYWJkNC1kMWQ2LTNlZTktNDgyNS03OWU2ZTE1ZTMyMWMiLCJhY3IiOiIxIiwiYWxsb3dlZC1vcmlnaW5zIjpbImh0dHA6Ly9sb2NhbGhvc3Q6NDIwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJkZWZhdWx0LXJvbGVzLWJkY2MtcmVhbG0iLCJBRE1JTiIsInVtYV9hdXRob3JpemF0aW9uIiwiVVNFUiJdfSwicmVzb3VyY2VfYWNjZXNzIjp7ImFjY291bnQiOnsicm9sZXMiOlsibWFuYWdlLWFjY291bnQiLCJtYW5hZ2UtYWNjb3VudC1saW5rcyIsInZpZXctcHJvZmlsZSJdfX0sInNjb3BlIjoicHJvZmlsZSBlbWFpbCIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwibmFtZSI6IlZvbHRhaXJlIEhvdW50b25kamkiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiJ1c2VyMiIsImdpdmVuX25hbWUiOiJWb2x0YWlyZSIsImZhbWlseV9uYW1lIjoiSG91bnRvbmRqaSIsImVtYWlsIjoidXNlcjJAZ21haWwuY29tIn0.KvDjNW5nFOsoWTB9ijb30simyxP-U0JP3EJyUyNBO7dfn2qn9eqomw79OpqM8IjB4hNg4y6B1AFATy3kZnjBFH8hQ0B51j_jHPudlXzeOe4ynqlLBuhFtWQioSUK2gafWLoOUQK_byz9HqR5gaj_XypAKYqaKIFBVvSsws_fZOnk628Bf8XAPMjYP0KGZUA1W2CwhPz_4j1I2BRa9ZBfguOD8sUSrBbTJAUKF6gwRiUen9k--JN5iC6kNBEwdda0uXFaQICNd33WXP697hfB7YsIejZ6XuDdWZsU4aDQjx_js1uyg1uEC0zUjf4jYEWKuVZTLaIASBheCcAAeiQwog",
+    "issuedAt": "2026-01-01T14:49:00Z",
+    "expiresAt": "2026-01-01T14:54:00Z",
+    "headers": {
+      "kid": "FGlM_0I8xdJ-rynTNOXxB-WudI04ShbnNmpg58j7csY",
+      "typ": "JWT",
+      "alg": "RS256"
+    },
+    "claims": {
+      "sub": "2c40ed31-51f2-4418-ad96-a2dc9250f696",
+      "resource_access": {
+        "account": {
+          "roles": [
+            "manage-account",
+            "manage-account-links",
+            "view-profile"
+          ]
+        }
+      },
+      "email_verified": false,
+      "allowed-origins": [
+        "http://localhost:4200"
+      ],
+      "iss": "http://localhost:8080/realms/bdcc-realm",
+      "typ": "Bearer",
+      "preferred_username": "user2",
+      "given_name": "Voltaire",
+      "sid": "d4b1abd4-d1d6-3ee9-4825-79e6e15e321c",
+      "aud": [
+        "account"
+      ],
+      "acr": "1",
+      "realm_access": {
+        "roles": [
+          "offline_access",
+          "default-roles-bdcc-realm",
+          "ADMIN",
+          "uma_authorization",
+          "USER"
+        ]
+      },
+      "azp": "ecom-client-ang",
+      "scope": "profile email",
+      "name": "Voltaire Hountondji",
+      "exp": "2026-01-01T14:54:00Z",
+      "iat": "2026-01-01T14:49:00Z",
+      "family_name": "Hountondji",
+      "jti": "onrtro:4ca67473-eb60-9854-a742-4dc11953aa25",
+      "email": "user2@gmail.com"
+    },
+    "id": "onrtro:4ca67473-eb60-9854-a742-4dc11953aa25",
+    "audience": [
+      "account"
+    ],
+    "issuer": "http://localhost:8080/realms/bdcc-realm",
+    "notBefore": null,
+    "subject": "2c40ed31-51f2-4418-ad96-a2dc9250f696"
+  },
+  "credentials": {
+    "tokenValue": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJGR2xNXzBJOHhkSi1yeW5UTk9YeEItV3VkSTA0U2hibk5tcGc1OGo3Y3NZIn0.eyJleHAiOjE3NjcyNzkyNDAsImlhdCI6MTc2NzI3ODk0MCwianRpIjoib25ydHJvOjRjYTY3NDczLWViNjAtOTg1NC1hNzQyLTRkYzExOTUzYWEyNSIsImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODA4MC9yZWFsbXMvYmRjYy1yZWFsbSIsImF1ZCI6ImFjY291bnQiLCJzdWIiOiIyYzQwZWQzMS01MWYyLTQ0MTgtYWQ5Ni1hMmRjOTI1MGY2OTYiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJlY29tLWNsaWVudC1hbmciLCJzaWQiOiJkNGIxYWJkNC1kMWQ2LTNlZTktNDgyNS03OWU2ZTE1ZTMyMWMiLCJhY3IiOiIxIiwiYWxsb3dlZC1vcmlnaW5zIjpbImh0dHA6Ly9sb2NhbGhvc3Q6NDIwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJkZWZhdWx0LXJvbGVzLWJkY2MtcmVhbG0iLCJBRE1JTiIsInVtYV9hdXRob3JpemF0aW9uIiwiVVNFUiJdfSwicmVzb3VyY2VfYWNjZXNzIjp7ImFjY291bnQiOnsicm9sZXMiOlsibWFuYWdlLWFjY291bnQiLCJtYW5hZ2UtYWNjb3VudC1saW5rcyIsInZpZXctcHJvZmlsZSJdfX0sInNjb3BlIjoicHJvZmlsZSBlbWFpbCIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwibmFtZSI6IlZvbHRhaXJlIEhvdW50b25kamkiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiJ1c2VyMiIsImdpdmVuX25hbWUiOiJWb2x0YWlyZSIsImZhbWlseV9uYW1lIjoiSG91bnRvbmRqaSIsImVtYWlsIjoidXNlcjJAZ21haWwuY29tIn0.KvDjNW5nFOsoWTB9ijb30simyxP-U0JP3EJyUyNBO7dfn2qn9eqomw79OpqM8IjB4hNg4y6B1AFATy3kZnjBFH8hQ0B51j_jHPudlXzeOe4ynqlLBuhFtWQioSUK2gafWLoOUQK_byz9HqR5gaj_XypAKYqaKIFBVvSsws_fZOnk628Bf8XAPMjYP0KGZUA1W2CwhPz_4j1I2BRa9ZBfguOD8sUSrBbTJAUKF6gwRiUen9k--JN5iC6kNBEwdda0uXFaQICNd33WXP697hfB7YsIejZ6XuDdWZsU4aDQjx_js1uyg1uEC0zUjf4jYEWKuVZTLaIASBheCcAAeiQwog",
+    "issuedAt": "2026-01-01T14:49:00Z",
+    "expiresAt": "2026-01-01T14:54:00Z",
+    "headers": {
+      "kid": "FGlM_0I8xdJ-rynTNOXxB-WudI04ShbnNmpg58j7csY",
+      "typ": "JWT",
+      "alg": "RS256"
+    },
+    "claims": {
+      "sub": "2c40ed31-51f2-4418-ad96-a2dc9250f696",
+      "resource_access": {
+        "account": {
+          "roles": [
+            "manage-account",
+            "manage-account-links",
+            "view-profile"
+          ]
+        }
+      },
+      "email_verified": false,
+      "allowed-origins": [
+        "http://localhost:4200"
+      ],
+      "iss": "http://localhost:8080/realms/bdcc-realm",
+      "typ": "Bearer",
+      "preferred_username": "user2",
+      "given_name": "Voltaire",
+      "sid": "d4b1abd4-d1d6-3ee9-4825-79e6e15e321c",
+      "aud": [
+        "account"
+      ],
+      "acr": "1",
+      "realm_access": {
+        "roles": [
+          "offline_access",
+          "default-roles-bdcc-realm",
+          "ADMIN",
+          "uma_authorization",
+          "USER"
+        ]
+      },
+      "azp": "ecom-client-ang",
+      "scope": "profile email",
+      "name": "Voltaire Hountondji",
+      "exp": "2026-01-01T14:54:00Z",
+      "iat": "2026-01-01T14:49:00Z",
+      "family_name": "Hountondji",
+      "jti": "onrtro:4ca67473-eb60-9854-a742-4dc11953aa25",
+      "email": "user2@gmail.com"
+    },
+    "id": "onrtro:4ca67473-eb60-9854-a742-4dc11953aa25",
+    "audience": [
+      "account"
+    ],
+    "issuer": "http://localhost:8080/realms/bdcc-realm",
+    "notBefore": null,
+    "subject": "2c40ed31-51f2-4418-ad96-a2dc9250f696"
+  },
+  "token": {
+    "tokenValue": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJGR2xNXzBJOHhkSi1yeW5UTk9YeEItV3VkSTA0U2hibk5tcGc1OGo3Y3NZIn0.eyJleHAiOjE3NjcyNzkyNDAsImlhdCI6MTc2NzI3ODk0MCwianRpIjoib25ydHJvOjRjYTY3NDczLWViNjAtOTg1NC1hNzQyLTRkYzExOTUzYWEyNSIsImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODA4MC9yZWFsbXMvYmRjYy1yZWFsbSIsImF1ZCI6ImFjY291bnQiLCJzdWIiOiIyYzQwZWQzMS01MWYyLTQ0MTgtYWQ5Ni1hMmRjOTI1MGY2OTYiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJlY29tLWNsaWVudC1hbmciLCJzaWQiOiJkNGIxYWJkNC1kMWQ2LTNlZTktNDgyNS03OWU2ZTE1ZTMyMWMiLCJhY3IiOiIxIiwiYWxsb3dlZC1vcmlnaW5zIjpbImh0dHA6Ly9sb2NhbGhvc3Q6NDIwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJkZWZhdWx0LXJvbGVzLWJkY2MtcmVhbG0iLCJBRE1JTiIsInVtYV9hdXRob3JpemF0aW9uIiwiVVNFUiJdfSwicmVzb3VyY2VfYWNjZXNzIjp7ImFjY291bnQiOnsicm9sZXMiOlsibWFuYWdlLWFjY291bnQiLCJtYW5hZ2UtYWNjb3VudC1saW5rcyIsInZpZXctcHJvZmlsZSJdfX0sInNjb3BlIjoicHJvZmlsZSBlbWFpbCIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwibmFtZSI6IlZvbHRhaXJlIEhvdW50b25kamkiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiJ1c2VyMiIsImdpdmVuX25hbWUiOiJWb2x0YWlyZSIsImZhbWlseV9uYW1lIjoiSG91bnRvbmRqaSIsImVtYWlsIjoidXNlcjJAZ21haWwuY29tIn0.KvDjNW5nFOsoWTB9ijb30simyxP-U0JP3EJyUyNBO7dfn2qn9eqomw79OpqM8IjB4hNg4y6B1AFATy3kZnjBFH8hQ0B51j_jHPudlXzeOe4ynqlLBuhFtWQioSUK2gafWLoOUQK_byz9HqR5gaj_XypAKYqaKIFBVvSsws_fZOnk628Bf8XAPMjYP0KGZUA1W2CwhPz_4j1I2BRa9ZBfguOD8sUSrBbTJAUKF6gwRiUen9k--JN5iC6kNBEwdda0uXFaQICNd33WXP697hfB7YsIejZ6XuDdWZsU4aDQjx_js1uyg1uEC0zUjf4jYEWKuVZTLaIASBheCcAAeiQwog",
+    "issuedAt": "2026-01-01T14:49:00Z",
+    "expiresAt": "2026-01-01T14:54:00Z",
+    "headers": {
+      "kid": "FGlM_0I8xdJ-rynTNOXxB-WudI04ShbnNmpg58j7csY",
+      "typ": "JWT",
+      "alg": "RS256"
+    },
+    "claims": {
+      "sub": "2c40ed31-51f2-4418-ad96-a2dc9250f696",
+      "resource_access": {
+        "account": {
+          "roles": [
+            "manage-account",
+            "manage-account-links",
+            "view-profile"
+          ]
+        }
+      },
+      "email_verified": false,
+      "allowed-origins": [
+        "http://localhost:4200"
+      ],
+      "iss": "http://localhost:8080/realms/bdcc-realm",
+      "typ": "Bearer",
+      "preferred_username": "user2",
+      "given_name": "Voltaire",
+      "sid": "d4b1abd4-d1d6-3ee9-4825-79e6e15e321c",
+      "aud": [
+        "account"
+      ],
+      "acr": "1",
+      "realm_access": {
+        "roles": [
+          "offline_access",
+          "default-roles-bdcc-realm",
+          "ADMIN",
+          "uma_authorization",
+          "USER"
+        ]
+      },
+      "azp": "ecom-client-ang",
+      "scope": "profile email",
+      "name": "Voltaire Hountondji",
+      "exp": "2026-01-01T14:54:00Z",
+      "iat": "2026-01-01T14:49:00Z",
+      "family_name": "Hountondji",
+      "jti": "onrtro:4ca67473-eb60-9854-a742-4dc11953aa25",
+      "email": "user2@gmail.com"
+    },
+    "id": "onrtro:4ca67473-eb60-9854-a742-4dc11953aa25",
+    "audience": [
+      "account"
+    ],
+    "issuer": "http://localhost:8080/realms/bdcc-realm",
+    "notBefore": null,
+    "subject": "2c40ed31-51f2-4418-ad96-a2dc9250f696"
+  },
+  "name": "user2",
+  "tokenAttributes": {
+    "sub": "2c40ed31-51f2-4418-ad96-a2dc9250f696",
+    "resource_access": {
+      "account": {
+        "roles": [
+          "manage-account",
+          "manage-account-links",
+          "view-profile"
+        ]
+      }
+    },
+    "email_verified": false,
+    "allowed-origins": [
+      "http://localhost:4200"
+    ],
+    "iss": "http://localhost:8080/realms/bdcc-realm",
+    "typ": "Bearer",
+    "preferred_username": "user2",
+    "given_name": "Voltaire",
+    "sid": "d4b1abd4-d1d6-3ee9-4825-79e6e15e321c",
+    "aud": [
+      "account"
+    ],
+    "acr": "1",
+    "realm_access": {
+      "roles": [
+        "offline_access",
+        "default-roles-bdcc-realm",
+        "ADMIN",
+        "uma_authorization",
+        "USER"
+      ]
+    },
+    "azp": "ecom-client-ang",
+    "scope": "profile email",
+    "name": "Voltaire Hountondji",
+    "exp": "2026-01-01T14:54:00Z",
+    "iat": "2026-01-01T14:49:00Z",
+    "family_name": "Hountondji",
+    "jti": "onrtro:4ca67473-eb60-9854-a742-4dc11953aa25",
+    "email": "user2@gmail.com"
+  }
+}
+>> C:\Users\DELL\Pictures\springProject\ecom-bdcc-app\.idea\httpClient\01-01\HTTP Request ▏#5\2026-01-01T155012.json

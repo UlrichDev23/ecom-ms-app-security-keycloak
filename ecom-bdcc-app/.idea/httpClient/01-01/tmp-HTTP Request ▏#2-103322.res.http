@@ -1,0 +1,17 @@
+// Status: 401, time: 17ms, size: 98 B
+### HTTP Request ▏#2
+POST http://localhost:8080/realms/bdcc-realm/protocol/openid-connect/token HTTP/1.1
+cache-control: no-store
+content-length: 98
+content-type: application/json
+pragma: no-cache
+referrer-policy: no-referrer
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+
+{
+  "error": "unauthorized_client",
+  "error_description": "Invalid client or Invalid client credentials"
+}
+>> C:\Users\DELL\Pictures\springProject\ecom-bdcc-app\.idea\httpClient\01-01\HTTP Request ▏#2\2026-01-01T103322.json

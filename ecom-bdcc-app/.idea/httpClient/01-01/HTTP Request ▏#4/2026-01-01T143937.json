@@ -1,0 +1,6 @@
+{
+  "timestamp": "2026-01-01T13:39:37.248+00:00",
+  "status": 500,
+  "error": "Internal Server Error",
+  "path": "/api/product"
+}

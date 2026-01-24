@@ -1,0 +1,17 @@
+// Status: 401, time: 46ms, size: 0 B
+### HTTP Request ▏#4
+GET http://localhost:8087/api/product HTTP/1.1
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+content-length: 0
+date: Thu, 01 Jan 2026 13:34:21 GMT
+expires: 0
+pragma: no-cache
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+www-authenticate: Bearer error="invalid_token", error_description="An error occurred while attempting to decode the Jwt: Jwt expired at 2026-01-01T11:07:25Z", error_uri="https://tools.ietf.org/html/rfc6750#section-3.1"
+x-content-type-options: nosniff
+x-xss-protection: 0
+
+
+>> C:\Users\DELL\Pictures\springProject\ecom-bdcc-app\.idea\httpClient\01-01\HTTP Request ▏#4\2026-01-01T143421.txt

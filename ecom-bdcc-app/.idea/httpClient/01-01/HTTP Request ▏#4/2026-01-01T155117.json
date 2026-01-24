@@ -1,0 +1,20 @@
+[
+  {
+    "id": "3487ed0c-b040-4dad-a25b-01557fceb705",
+    "name": "Computer",
+    "price": 4300.0,
+    "quantity": 25
+  },
+  {
+    "id": "bdddbaae-db2e-4ada-a4d3-cc0ef5dac93c",
+    "name": "Printer",
+    "price": 2700.0,
+    "quantity": 40
+  },
+  {
+    "id": "a21cf9f8-5486-47c0-ad41-343f4ff88902",
+    "name": "Smart phone",
+    "price": 6500.0,
+    "quantity": 12
+  }
+]

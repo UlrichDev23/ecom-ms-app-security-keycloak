@@ -1,0 +1,17 @@
+// Status: 401, time: 125ms, size: 0 B
+### HTTP Request ▏#4
+GET http://localhost:8087/api/product HTTP/1.1
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+content-length: 0
+date: Thu, 01 Jan 2026 10:41:21 GMT
+expires: 0
+pragma: no-cache
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+www-authenticate: Bearer
+x-content-type-options: nosniff
+x-xss-protection: 0
+
+
+>> C:\Users\DELL\Pictures\springProject\ecom-bdcc-app\.idea\httpClient\01-01\HTTP Request ▏#4\2026-01-01T114121.txt

@@ -1,0 +1,7 @@
+// Size: 102 B
+### HTTP Request ▏#3
+POST http://localhost:8080/realms/bdcc-realm/protocol/openid-connect/token HTTP/1.1
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 102
+
+grant_type=client_credentials&client_id=ecom-client-ang&client_secret=9feKVuKIsoIqeKyUwGK28UvdC46y0Ts0
